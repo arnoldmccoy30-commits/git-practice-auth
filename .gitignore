@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local databases
+*.db
+
+# Environment/secret files
+.env
+.env.*
+
+# Local-only config (real dev settings, not examples)
+config/dev_settings.py
+
+# Anything we drop here that shouldn't go in Git
+var/
